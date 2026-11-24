@@ -1,0 +1,8 @@
+{
+    "name": "FeiYu.Shop.Tests",
+    "references": ["FeiYu.Shop"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll", "Newtonsoft.Json.dll"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
